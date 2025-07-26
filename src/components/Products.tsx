@@ -26,39 +26,39 @@ const Products = () => {
   ];
 
   return (
-    <section id="products" className="py-20 bg-steel">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-steel-foreground mb-4">
-            Our Pulley Range
-          </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Comprehensive selection of precision pulleys designed specifically for textile machinery applications
+    <section id="products" className="py-24 bg-gradient-subtle">
+      <div className="container mx-auto px-6">
+        <div className="text-center mb-20 animate-fade-in">
+          <h2 className="text-5xl md:text-6xl font-serif font-bold text-foreground mb-6">Our Premium Pulleys</h2>
+          <p className="text-xl md:text-2xl text-muted-foreground max-w-4xl mx-auto leading-relaxed font-light">
+            Precision-engineered pulleys designed for optimal performance in textile machinery. 
+            Each product is crafted with meticulous attention to detail and quality.
           </p>
         </div>
         
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-3 gap-10">
           {products.map((product, index) => (
-            <Card key={index} className="overflow-hidden group hover:shadow-lg transition-shadow">
+            <Card key={index} className="group overflow-hidden shadow-elegant hover:shadow-luxury transition-all duration-500 transform hover:scale-[1.02] bg-card/50 backdrop-blur-sm border-0 animate-slide-up" style={{ animationDelay: `${index * 200}ms` }}>
               <div className="aspect-[4/3] overflow-hidden">
                 <img 
                   src={product.image}
                   alt={product.title}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />
+                <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               </div>
-              <CardHeader>
-                <CardTitle className="text-2xl">{product.title}</CardTitle>
-                <CardDescription className="text-base">
+              <CardHeader className="p-8">
+                <CardTitle className="text-2xl font-serif font-semibold group-hover:text-luxury transition-colors duration-300">{product.title}</CardTitle>
+                <CardDescription className="text-muted-foreground leading-relaxed">
                   {product.description}
                 </CardDescription>
               </CardHeader>
-              <CardContent>
-                <ul className="space-y-2">
+              <CardContent className="px-8 pb-8">
+                <ul className="space-y-3">
                   {product.features.map((feature, featureIndex) => (
-                    <li key={featureIndex} className="flex items-center">
-                      <div className="w-2 h-2 bg-primary rounded-full mr-3"></div>
-                      <span className="text-muted-foreground">{feature}</span>
+                    <li key={featureIndex} className="flex items-center text-muted-foreground group-hover:text-foreground transition-colors duration-300">
+                      <span className="w-2 h-2 bg-luxury rounded-full mr-3 flex-shrink-0"></span>
+                      {feature}
                     </li>
                   ))}
                 </ul>

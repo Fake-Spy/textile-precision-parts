@@ -7,23 +7,22 @@ const About = () => {
   ];
 
   return (
-    <section id="about" className="py-20 bg-background">
-      <div className="container mx-auto px-4">
+    <section id="about" className="py-28 bg-gradient-to-b from-background to-muted/30">
+      <div className="container mx-auto px-6">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
-          <div>
-            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              Precision Pulley Engineering for Textile Excellence
+          <div className="animate-fade-in">
+            <h2 className="text-5xl md:text-6xl font-serif font-bold text-foreground mb-8">
+              25+ Years of Excellence
             </h2>
-            <div className="space-y-4 text-lg text-muted-foreground">
+            <div className="space-y-6 text-xl text-muted-foreground font-light leading-relaxed">
               <p>
-                With over 25 years of experience in pulley manufacturing, we specialize in 
-                producing high-precision pulleys for the textile industry. Our state-of-the-art 
-                facility combines traditional craftsmanship with modern CNC technology.
+                Sai Krupa Engineering Works has been at the forefront of precision engineering 
+                in the textile industry for over two decades. Our commitment to quality and 
+                innovation has made us a trusted partner for textile manufacturers worldwide.
               </p>
               <p>
-                Every pulley we manufacture undergoes rigorous quality control to ensure it meets 
-                the demanding requirements of textile machinery operations. From small-batch custom 
-                orders to large-scale production runs, we deliver excellence every time.
+                With state-of-the-art manufacturing facilities and a team of skilled engineers, 
+                we deliver pulleys that meet the highest standards of precision and durability.
               </p>
               <p>
                 Our experienced engineering team works closely with clients to develop pulley solutions 
@@ -35,8 +34,8 @@ const About = () => {
           
           <div className="grid grid-cols-2 gap-8">
             {stats.map((stat, index) => (
-              <div key={index} className="text-center">
-                <div className="text-4xl md:text-5xl font-bold text-primary mb-2">
+              <div key={index} className="text-center group">
+                <div className="text-4xl md:text-5xl font-serif font-bold bg-gradient-luxury bg-clip-text text-transparent mb-3 group-hover:animate-luxury-glow transition-all duration-300">
                   {stat.number}
                 </div>
                 <div className="text-muted-foreground font-medium">
@@ -47,34 +46,34 @@ const About = () => {
           </div>
         </div>
         
-        <div className="mt-16 grid md:grid-cols-3 gap-8">
-          <div className="text-center">
-            <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
-              <div className="w-8 h-8 bg-primary rounded"></div>
+        <div className="mt-20 grid md:grid-cols-3 gap-10">
+          <div className="group text-center p-8 shadow-elegant hover:shadow-luxury transition-all duration-500 transform hover:scale-[1.02] bg-card/70 backdrop-blur-sm rounded-xl animate-slide-up">
+            <div className="w-16 h-16 bg-gradient-luxury rounded-xl flex items-center justify-center mx-auto mb-6 group-hover:animate-luxury-glow transition-all duration-300">
+              <span className="text-3xl">🏆</span>
             </div>
-            <h3 className="text-xl font-semibold mb-2">Quality Assurance</h3>
-            <p className="text-muted-foreground">
-              ISO certified manufacturing processes with comprehensive quality control at every stage
+            <h3 className="text-2xl font-serif font-semibold text-foreground mb-4 group-hover:text-luxury transition-colors duration-300">Quality Assurance</h3>
+            <p className="text-muted-foreground leading-relaxed">
+              Rigorous quality control processes ensure every pulley meets international standards.
             </p>
           </div>
           
-          <div className="text-center">
-            <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
-              <div className="w-8 h-8 bg-accent rounded"></div>
+          <div className="group text-center p-8 shadow-elegant hover:shadow-luxury transition-all duration-500 transform hover:scale-[1.02] bg-card/70 backdrop-blur-sm rounded-xl animate-slide-up" style={{ animationDelay: '200ms' }}>
+            <div className="w-16 h-16 bg-gradient-luxury rounded-xl flex items-center justify-center mx-auto mb-6 group-hover:animate-luxury-glow transition-all duration-300">
+              <span className="text-3xl">⚙️</span>
             </div>
-            <h3 className="text-xl font-semibold mb-2">Custom Solutions</h3>
-            <p className="text-muted-foreground">
-              Tailored pulley solutions to meet your specific textile machinery requirements
+            <h3 className="text-2xl font-serif font-semibold text-foreground mb-4 group-hover:text-luxury transition-colors duration-300">Custom Solutions</h3>
+            <p className="text-muted-foreground leading-relaxed">
+              Tailored pulley designs to meet specific requirements and applications.
             </p>
           </div>
           
-          <div className="text-center">
-            <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
-              <div className="w-8 h-8 bg-industrial rounded"></div>
+          <div className="group text-center p-8 shadow-elegant hover:shadow-luxury transition-all duration-500 transform hover:scale-[1.02] bg-card/70 backdrop-blur-sm rounded-xl animate-slide-up" style={{ animationDelay: '400ms' }}>
+            <div className="w-16 h-16 bg-gradient-luxury rounded-xl flex items-center justify-center mx-auto mb-6 group-hover:animate-luxury-glow transition-all duration-300">
+              <span className="text-3xl">🚀</span>
             </div>
-            <h3 className="text-xl font-semibold mb-2">Fast Delivery</h3>
-            <p className="text-muted-foreground">
-              Rapid turnaround times to minimize your production downtime and maximize efficiency
+            <h3 className="text-2xl font-serif font-semibold text-foreground mb-4 group-hover:text-luxury transition-colors duration-300">Fast Delivery</h3>
+            <p className="text-muted-foreground leading-relaxed">
+              Quick turnaround times without compromising on quality or precision.
             </p>
           </div>
         </div>

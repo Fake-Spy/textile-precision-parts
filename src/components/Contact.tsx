@@ -45,191 +45,189 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="py-20 bg-muted">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
-            Request a Quote
-          </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Get in touch with our engineering team for custom quotes and technical specifications
+    <section id="contact" className="py-28 bg-gradient-to-b from-muted/30 to-background">
+      <div className="container mx-auto px-6">
+        <div className="text-center mb-20 animate-fade-in">
+          <h2 className="text-5xl md:text-6xl font-serif font-bold text-foreground mb-6">Request a Quote</h2>
+          <p className="text-xl md:text-2xl text-muted-foreground max-w-4xl mx-auto leading-relaxed font-light">
+            Get in touch with us for custom pulley solutions. Our team will respond within 24 hours 
+            with detailed specifications and pricing.
           </p>
         </div>
         
-        <div className="grid lg:grid-cols-3 gap-12">
-          <div className="lg:col-span-2">
-            <Card>
-              <CardHeader>
-                <CardTitle>Quote Request Form</CardTitle>
-                <CardDescription>
-                  Please provide detailed information about your requirements for an accurate quote
-                </CardDescription>
-              </CardHeader>
-              <CardContent>
-                <form onSubmit={handleSubmit} className="space-y-6">
-                  <div className="grid md:grid-cols-2 gap-4">
-                    <div>
-                      <Label htmlFor="name">Full Name *</Label>
-                      <Input
-                        id="name"
-                        name="name"
-                        value={formData.name}
-                        onChange={handleInputChange}
-                        required
-                      />
-                    </div>
-                    <div>
-                      <Label htmlFor="email">Email *</Label>
-                      <Input
-                        id="email"
-                        name="email"
-                        type="email"
-                        value={formData.email}
-                        onChange={handleInputChange}
-                        required
-                      />
-                    </div>
-                  </div>
-                  
-                  <div className="grid md:grid-cols-2 gap-4">
-                    <div>
-                      <Label htmlFor="company">Company Name *</Label>
-                      <Input
-                        id="company"
-                        name="company"
-                        value={formData.company}
-                        onChange={handleInputChange}
-                        required
-                      />
-                    </div>
-                    <div>
-                      <Label htmlFor="phone">Phone Number</Label>
-                      <Input
-                        id="phone"
-                        name="phone"
-                        type="tel"
-                        value={formData.phone}
-                        onChange={handleInputChange}
-                      />
-                    </div>
-                  </div>
-                  
-                  <div className="grid md:grid-cols-2 gap-4">
-                    <div>
-                      <Label htmlFor="productType">Product Type *</Label>
-                      <Input
-                        id="productType"
-                        name="productType"
-                        placeholder="e.g., Pulleys, Bearings, Custom Parts"
-                        value={formData.productType}
-                        onChange={handleInputChange}
-                        required
-                      />
-                    </div>
-                    <div>
-                      <Label htmlFor="quantity">Estimated Quantity</Label>
-                      <Input
-                        id="quantity"
-                        name="quantity"
-                        placeholder="e.g., 100 pieces"
-                        value={formData.quantity}
-                        onChange={handleInputChange}
-                      />
-                    </div>
-                  </div>
-                  
-                  <div>
-                    <Label htmlFor="specifications">Technical Specifications</Label>
-                    <Textarea
-                      id="specifications"
-                      name="specifications"
-                      placeholder="Please provide dimensions, materials, tolerances, and any other technical requirements"
-                      value={formData.specifications}
-                      onChange={handleInputChange}
-                      rows={4}
-                    />
-                  </div>
-                  
-                  <div>
-                    <Label htmlFor="message">Additional Message</Label>
-                    <Textarea
-                      id="message"
-                      name="message"
-                      placeholder="Any additional information about your project or timeline"
-                      value={formData.message}
-                      onChange={handleInputChange}
-                      rows={3}
-                    />
-                  </div>
-                  
-                  <Button type="submit" size="lg" className="w-full bg-accent hover:bg-accent/90">
-                    Submit Quote Request
-                  </Button>
-                </form>
-              </CardContent>
-            </Card>
+        <div className="grid lg:grid-cols-2 gap-16">
+          <div className="p-10 shadow-luxury bg-card/70 backdrop-blur-sm border-0 rounded-xl animate-slide-up">
+            <h3 className="text-3xl font-serif font-semibold text-foreground mb-8">Quote Request Form</h3>
+            <form onSubmit={handleSubmit} className="space-y-6">
+              <div className="grid md:grid-cols-2 gap-6">
+                <div>
+                  <Label htmlFor="name" className="text-base font-medium text-foreground mb-3">Full Name *</Label>
+                  <Input
+                    id="name"
+                    name="name"
+                    value={formData.name}
+                    onChange={handleInputChange}
+                    required
+                    className="h-12 rounded-lg border-border/50 focus:border-luxury focus:ring-luxury/20"
+                  />
+                </div>
+                <div>
+                  <Label htmlFor="email" className="text-base font-medium text-foreground mb-3">Email *</Label>
+                  <Input
+                    id="email"
+                    name="email"
+                    type="email"
+                    value={formData.email}
+                    onChange={handleInputChange}
+                    required
+                    className="h-12 rounded-lg border-border/50 focus:border-luxury focus:ring-luxury/20"
+                  />
+                </div>
+              </div>
+              
+              <div className="grid md:grid-cols-2 gap-6">
+                <div>
+                  <Label htmlFor="company" className="text-base font-medium text-foreground mb-3">Company Name *</Label>
+                  <Input
+                    id="company"
+                    name="company"
+                    value={formData.company}
+                    onChange={handleInputChange}
+                    required
+                    className="h-12 rounded-lg border-border/50 focus:border-luxury focus:ring-luxury/20"
+                  />
+                </div>
+                <div>
+                  <Label htmlFor="phone" className="text-base font-medium text-foreground mb-3">Phone Number</Label>
+                  <Input
+                    id="phone"
+                    name="phone"
+                    type="tel"
+                    value={formData.phone}
+                    onChange={handleInputChange}
+                    className="h-12 rounded-lg border-border/50 focus:border-luxury focus:ring-luxury/20"
+                  />
+                </div>
+              </div>
+              
+              <div className="grid md:grid-cols-2 gap-6">
+                <div>
+                  <Label htmlFor="productType" className="text-base font-medium text-foreground mb-3">Product Type *</Label>
+                  <Input
+                    id="productType"
+                    name="productType"
+                    placeholder="e.g., V-Belt Pulley"
+                    value={formData.productType}
+                    onChange={handleInputChange}
+                    required
+                    className="h-12 rounded-lg border-border/50 focus:border-luxury focus:ring-luxury/20"
+                  />
+                </div>
+                <div>
+                  <Label htmlFor="quantity" className="text-base font-medium text-foreground mb-3">Estimated Quantity</Label>
+                  <Input
+                    id="quantity"
+                    name="quantity"
+                    placeholder="e.g., 100 pieces"
+                    value={formData.quantity}
+                    onChange={handleInputChange}
+                    className="h-12 rounded-lg border-border/50 focus:border-luxury focus:ring-luxury/20"
+                  />
+                </div>
+              </div>
+              
+              <div>
+                <Label htmlFor="specifications" className="text-base font-medium text-foreground mb-3">Technical Specifications</Label>
+                <Textarea
+                  id="specifications"
+                  name="specifications"
+                  placeholder="Diameter, bore size, material preferences, etc."
+                  value={formData.specifications}
+                  onChange={handleInputChange}
+                  rows={4}
+                  className="rounded-lg border-border/50 focus:border-luxury focus:ring-luxury/20"
+                />
+              </div>
+              
+              <div>
+                <Label htmlFor="message" className="text-base font-medium text-foreground mb-3">Additional Message</Label>
+                <Textarea
+                  id="message"
+                  name="message"
+                  placeholder="Additional requirements or questions..."
+                  value={formData.message}
+                  onChange={handleInputChange}
+                  rows={3}
+                  className="rounded-lg border-border/50 focus:border-luxury focus:ring-luxury/20"
+                />
+              </div>
+              
+              <Button 
+                type="submit" 
+                variant="luxury" 
+                size="lg" 
+                className="w-full text-lg py-8 font-semibold"
+              >
+                Send Quote Request
+              </Button>
+            </form>
           </div>
           
-          <div className="space-y-6">
-            <Card>
-              <CardHeader>
-                <CardTitle>Contact Information</CardTitle>
-              </CardHeader>
-              <CardContent className="space-y-4">
+          <div className="space-y-10 animate-slide-up" style={{ animationDelay: '300ms' }}>
+            <div className="p-8 shadow-luxury bg-card/70 backdrop-blur-sm border-0 rounded-xl">
+              <h3 className="text-2xl font-serif font-semibold text-foreground mb-6">Contact Information</h3>
+              <div className="space-y-6">
                 <div>
-                  <h4 className="font-semibold text-foreground">Address</h4>
-                  <p className="text-muted-foreground">
-                    Industrial Estate Block A<br />
-                    Manufacturing District<br />
-                    City, State 12345
-                  </p>
+                  <h4 className="font-semibold text-foreground text-lg mb-2">Address</h4>
+                  <p className="text-muted-foreground leading-relaxed">Sai Krupa Engineering Works<br />
+                  Industrial Area, Textile Hub<br />
+                  Your City, State - 123456</p>
                 </div>
-                
                 <div>
-                  <h4 className="font-semibold text-foreground">Phone</h4>
-                  <p className="text-muted-foreground">+1 (555) 123-4567</p>
+                  <h4 className="font-semibold text-foreground text-lg mb-2">Phone</h4>
+                  <p className="text-muted-foreground">+91 98765 43210</p>
                 </div>
-                
                 <div>
-                  <h4 className="font-semibold text-foreground">Email</h4>
-                  <p className="text-muted-foreground">quotes@textilepartspro.com</p>
+                  <h4 className="font-semibold text-foreground text-lg mb-2">Email</h4>
+                  <p className="text-muted-foreground">info@saikrupaengineering.com</p>
                 </div>
-                
                 <div>
-                  <h4 className="font-semibold text-foreground">Business Hours</h4>
-                  <p className="text-muted-foreground">
-                    Monday - Friday: 8:00 AM - 6:00 PM<br />
-                    Saturday: 9:00 AM - 2:00 PM
-                  </p>
+                  <h4 className="font-semibold text-foreground text-lg mb-2">Business Hours</h4>
+                  <p className="text-muted-foreground leading-relaxed">Monday - Saturday: 9:00 AM - 6:00 PM<br />
+                  Sunday: Closed</p>
                 </div>
-              </CardContent>
-            </Card>
+              </div>
+            </div>
             
-            <Card>
-              <CardHeader>
-                <CardTitle>Why Choose Us?</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <div className="w-2 h-2 bg-primary rounded-full mt-2 mr-3 flex-shrink-0"></div>
-                    <span className="text-muted-foreground">Fast 24-48 hour quote turnaround</span>
-                  </li>
-                  <li className="flex items-start">
-                    <div className="w-2 h-2 bg-primary rounded-full mt-2 mr-3 flex-shrink-0"></div>
-                    <span className="text-muted-foreground">Competitive pricing for all order sizes</span>
-                  </li>
-                  <li className="flex items-start">
-                    <div className="w-2 h-2 bg-primary rounded-full mt-2 mr-3 flex-shrink-0"></div>
-                    <span className="text-muted-foreground">Expert engineering consultation</span>
-                  </li>
-                  <li className="flex items-start">
-                    <div className="w-2 h-2 bg-primary rounded-full mt-2 mr-3 flex-shrink-0"></div>
-                    <span className="text-muted-foreground">Quality guarantee on all products</span>
-                  </li>
-                </ul>
-              </CardContent>
-            </Card>
+            <div className="p-8 shadow-luxury bg-card/70 backdrop-blur-sm border-0 rounded-xl">
+              <h3 className="text-2xl font-serif font-semibold text-foreground mb-6">Why Choose Us?</h3>
+              <ul className="space-y-4">
+                <li className="flex items-start group">
+                  <span className="w-3 h-3 bg-gradient-luxury rounded-full mt-2 mr-4 flex-shrink-0 group-hover:animate-luxury-glow"></span>
+                  <span className="text-muted-foreground group-hover:text-foreground transition-colors duration-300">25+ years of industry experience</span>
+                </li>
+                <li className="flex items-start group">
+                  <span className="w-3 h-3 bg-gradient-luxury rounded-full mt-2 mr-4 flex-shrink-0 group-hover:animate-luxury-glow"></span>
+                  <span className="text-muted-foreground group-hover:text-foreground transition-colors duration-300">ISO certified manufacturing processes</span>
+                </li>
+                <li className="flex items-start group">
+                  <span className="w-3 h-3 bg-gradient-luxury rounded-full mt-2 mr-4 flex-shrink-0 group-hover:animate-luxury-glow"></span>
+                  <span className="text-muted-foreground group-hover:text-foreground transition-colors duration-300">Custom solutions for unique requirements</span>
+                </li>
+                <li className="flex items-start group">
+                  <span className="w-3 h-3 bg-gradient-luxury rounded-full mt-2 mr-4 flex-shrink-0 group-hover:animate-luxury-glow"></span>
+                  <span className="text-muted-foreground group-hover:text-foreground transition-colors duration-300">Quick turnaround times</span>
+                </li>
+                <li className="flex items-start group">
+                  <span className="w-3 h-3 bg-gradient-luxury rounded-full mt-2 mr-4 flex-shrink-0 group-hover:animate-luxury-glow"></span>
+                  <span className="text-muted-foreground group-hover:text-foreground transition-colors duration-300">Competitive pricing</span>
+                </li>
+                <li className="flex items-start group">
+                  <span className="w-3 h-3 bg-gradient-luxury rounded-full mt-2 mr-4 flex-shrink-0 group-hover:animate-luxury-glow"></span>
+                  <span className="text-muted-foreground group-hover:text-foreground transition-colors duration-300">Excellent after-sales support</span>
+                </li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>

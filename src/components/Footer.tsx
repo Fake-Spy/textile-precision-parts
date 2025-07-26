@@ -1,18 +1,17 @@
 const Footer = () => {
   return (
-    <footer className="bg-industrial text-industrial-foreground py-12">
-      <div className="container mx-auto px-4">
-        <div className="grid md:grid-cols-4 gap-8">
+    <footer className="bg-gradient-to-b from-primary to-premium text-primary-foreground py-16">
+      <div className="container mx-auto px-6">
+        <div className="grid md:grid-cols-4 gap-10">
           <div>
-            <div className="flex items-center space-x-2 mb-4">
-              <div className="w-8 h-8 bg-accent rounded flex items-center justify-center">
-                <span className="text-accent-foreground font-bold text-sm">SK</span>
+            <div className="flex items-center space-x-3 mb-6">
+              <div className="w-12 h-12 bg-gradient-luxury rounded-lg flex items-center justify-center shadow-lg">
+                <span className="text-luxury-foreground font-bold text-lg font-serif">SK</span>
               </div>
-              <span className="text-xl font-bold">Sai Krupa Engineering Works</span>
+              <span className="text-2xl font-serif font-medium">Sai Krupa Engineering Works</span>
             </div>
-            <p className="text-industrial-foreground/80">
-              Leading manufacturer of precision pulleys for textile machinery. 
-              Quality, reliability, and excellence in every pulley.
+            <p className="text-primary-foreground/80 leading-relaxed">
+              Leading manufacturer of precision pulleys for textile machinery since 1999.
             </p>
           </div>
           
