@@ -24,12 +24,12 @@ const Hero = () => {
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-4xl">
           <h1 className="text-5xl md:text-7xl font-bold text-primary-foreground mb-6">
-            Precision Mechanical Parts for 
+            Precision Pulleys for 
             <span className="block text-accent"> Textile Machinery</span>
           </h1>
           <p className="text-xl md:text-2xl text-primary-foreground/90 mb-8 max-w-2xl">
-            Manufacturing high-quality pulleys, bearings, and precision components for the textile industry. 
-            Trusted by manufacturers worldwide for over 20 years.
+            Manufacturing high-quality pulleys and precision components for the textile industry. 
+            Trusted by manufacturers worldwide for over 25 years.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <Button 

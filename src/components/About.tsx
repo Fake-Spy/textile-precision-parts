@@ -1,8 +1,8 @@
 const About = () => {
   const stats = [
-    { number: "20+", label: "Years Experience" },
+    { number: "25+", label: "Years Experience" },
     { number: "500+", label: "Clients Served" },
-    { number: "10,000+", label: "Parts Manufactured" },
+    { number: "15,000+", label: "Pulleys Manufactured" },
     { number: "99.8%", label: "Quality Rating" }
   ];
 
@@ -12,21 +12,21 @@ const About = () => {
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           <div>
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              Precision Engineering for Textile Excellence
+              Precision Pulley Engineering for Textile Excellence
             </h2>
             <div className="space-y-4 text-lg text-muted-foreground">
               <p>
-                With over two decades of experience in mechanical manufacturing, we specialize in 
-                producing high-precision components for the textile industry. Our state-of-the-art 
+                With over 25 years of experience in pulley manufacturing, we specialize in 
+                producing high-precision pulleys for the textile industry. Our state-of-the-art 
                 facility combines traditional craftsmanship with modern CNC technology.
               </p>
               <p>
-                Every component we manufacture undergoes rigorous quality control to ensure it meets 
+                Every pulley we manufacture undergoes rigorous quality control to ensure it meets 
                 the demanding requirements of textile machinery operations. From small-batch custom 
                 orders to large-scale production runs, we deliver excellence every time.
               </p>
               <p>
-                Our experienced engineering team works closely with clients to develop solutions 
+                Our experienced engineering team works closely with clients to develop pulley solutions 
                 that optimize machinery performance and reduce downtime, helping textile manufacturers 
                 stay competitive in today's market.
               </p>
@@ -64,7 +64,7 @@ const About = () => {
             </div>
             <h3 className="text-xl font-semibold mb-2">Custom Solutions</h3>
             <p className="text-muted-foreground">
-              Tailored manufacturing solutions to meet your specific textile machinery requirements
+              Tailored pulley solutions to meet your specific textile machinery requirements
             </p>
           </div>
           

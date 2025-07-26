@@ -6,22 +6,22 @@ const Footer = () => {
           <div>
             <div className="flex items-center space-x-2 mb-4">
               <div className="w-8 h-8 bg-accent rounded flex items-center justify-center">
-                <span className="text-accent-foreground font-bold text-sm">TP</span>
+                <span className="text-accent-foreground font-bold text-sm">SK</span>
               </div>
-              <span className="text-xl font-bold">TextileParts Pro</span>
+              <span className="text-xl font-bold">Sai Krupa Engineering Works</span>
             </div>
             <p className="text-industrial-foreground/80">
-              Leading manufacturer of precision mechanical components for textile machinery. 
-              Quality, reliability, and excellence in every part.
+              Leading manufacturer of precision pulleys for textile machinery. 
+              Quality, reliability, and excellence in every pulley.
             </p>
           </div>
           
           <div>
             <h3 className="font-semibold mb-4">Products</h3>
             <ul className="space-y-2 text-industrial-foreground/80">
-              <li>Precision Pulleys</li>
-              <li>Industrial Bearings</li>
-              <li>Mechanical Components</li>
+              <li>V-Belt Pulleys</li>
+              <li>Timing Belt Pulleys</li>
+              <li>Flat Belt Pulleys</li>
               <li>Custom Manufacturing</li>
             </ul>
           </div>
@@ -40,14 +40,14 @@ const Footer = () => {
             <h3 className="font-semibold mb-4">Contact</h3>
             <div className="space-y-2 text-industrial-foreground/80">
               <p>+1 (555) 123-4567</p>
-              <p>quotes@textilepartspro.com</p>
+              <p>quotes@saikrupaengineering.com</p>
               <p>Industrial Estate Block A<br />Manufacturing District</p>
             </div>
           </div>
         </div>
         
         <div className="border-t border-industrial-foreground/20 mt-8 pt-8 text-center text-industrial-foreground/60">
-          <p>&copy; 2024 TextileParts Pro. All rights reserved. | ISO 9001:2015 Certified</p>
+          <p>&copy; 2024 Sai Krupa Engineering Works. All rights reserved. | ISO 9001:2015 Certified</p>
         </div>
       </div>
     </footer>

@@ -6,22 +6,22 @@ import componentsImage from "@/assets/components.jpg";
 const Products = () => {
   const products = [
     {
-      title: "Precision Pulleys",
-      description: "High-quality pulleys designed for textile machinery with various groove profiles and sizes",
+      title: "V-Belt Pulleys",
+      description: "High-precision V-belt pulleys designed for optimal power transmission in textile machinery",
       image: pulleysImage,
-      features: ["V-belt pulleys", "Timing belt pulleys", "Flat belt pulleys", "Custom specifications"]
+      features: ["Single groove pulleys", "Multiple groove pulleys", "Variable pitch pulleys", "Custom specifications"]
     },
     {
-      title: "Industrial Bearings",
-      description: "Durable bearings engineered for continuous operation in textile manufacturing environments",
+      title: "Timing Belt Pulleys",
+      description: "Accurate timing belt pulleys ensuring precise synchronization in textile manufacturing processes",
       image: bearingsImage,
-      features: ["Ball bearings", "Roller bearings", "Thrust bearings", "Sealed units"]
+      features: ["HTD profile pulleys", "AT profile pulleys", "STD profile pulleys", "Custom tooth profiles"]
     },
     {
-      title: "Mechanical Components",
-      description: "Comprehensive range of precision mechanical parts for textile machinery applications",
+      title: "Flat Belt Pulleys",
+      description: "Smooth surface flat belt pulleys for consistent power transmission and reduced slip",
       image: componentsImage,
-      features: ["Gears & sprockets", "Shafts & couplings", "Bushings & sleeves", "Custom machining"]
+      features: ["Cast iron pulleys", "Steel pulleys", "Crowned pulleys", "Lagged pulleys"]
     }
   ];
 
@@ -30,10 +30,10 @@ const Products = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-steel-foreground mb-4">
-            Our Product Range
+            Our Pulley Range
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Comprehensive selection of precision mechanical components designed specifically for textile machinery applications
+            Comprehensive selection of precision pulleys designed specifically for textile machinery applications
           </p>
         </div>
         
