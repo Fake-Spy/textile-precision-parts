@@ -114,22 +114,15 @@ All colors MUST be HSL.
     scroll-behavior: smooth;
   }
 
-  /* Smooth scrolling for webkit browsers */
+  /* Hide scrollbar but keep functionality */
   ::-webkit-scrollbar {
-    width: 8px;
+    width: 0px;
+    background: transparent;
   }
 
-  ::-webkit-scrollbar-track {
-    background: hsl(var(--muted));
-  }
-
-  ::-webkit-scrollbar-thumb {
-    background: hsl(var(--luxury));
-    border-radius: 4px;
-  }
-
-  ::-webkit-scrollbar-thumb:hover {
-    background: hsl(var(--luxury) / 0.8);
+  /* For Firefox */
+  html {
+    scrollbar-width: none;
   }
 }
 
