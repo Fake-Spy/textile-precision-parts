@@ -4,6 +4,7 @@ import Products from "@/components/Products";
 import About from "@/components/About";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import ScrollGear from "@/components/ScrollGear";
 
 const Index = () => {
   return (
@@ -14,6 +15,7 @@ const Index = () => {
       <About />
       <Contact />
       <Footer />
+      <ScrollGear />
     </div>
   );
 };

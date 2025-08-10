@@ -2,8 +2,12 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import pulleysImage from "@/assets/pulleys.jpg";
 import bearingsImage from "@/assets/bearings.jpg";
 import componentsImage from "@/assets/components.jpg";
+import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 
 const Products = () => {
+  const { elementRef: titleRef, isVisible: titleVisible } = useScrollAnimation();
+  const { elementRef: gridRef, isVisible: gridVisible } = useScrollAnimation();
+  
   const products = [
     {
       title: "V-Belt Pulleys",
@@ -26,9 +30,12 @@ const Products = () => {
   ];
 
   return (
-    <section id="products" className="py-24 bg-gradient-subtle">
+    <section id="products" className="py-24 bg-gradient-subtle overflow-hidden">
       <div className="container mx-auto px-6">
-        <div className="text-center mb-20 animate-fade-in">
+        <div 
+          ref={titleRef}
+          className={`text-center mb-20 scroll-fade-in ${titleVisible ? 'in-view' : ''}`}
+        >
           <h2 className="text-5xl md:text-6xl font-serif font-bold text-foreground mb-6">Our Premium Pulleys</h2>
           <p className="text-xl md:text-2xl text-muted-foreground max-w-4xl mx-auto leading-relaxed font-light">
             Precision-engineered pulleys designed for optimal performance in textile machinery. 
@@ -36,9 +43,19 @@ const Products = () => {
           </p>
         </div>
         
-        <div className="grid md:grid-cols-3 gap-10">
-          {products.map((product, index) => (
-            <Card key={index} className="group overflow-hidden shadow-elegant hover:shadow-luxury transition-all duration-500 transform hover:scale-[1.02] bg-card/50 backdrop-blur-sm border-0 animate-slide-up" style={{ animationDelay: `${index * 200}ms` }}>
+        <div 
+          ref={gridRef}
+          className={`grid md:grid-cols-3 gap-10 scroll-scale ${gridVisible ? 'in-view' : ''}`}
+        >
+          {products.map((product, index) => {
+            const animationClass = index % 2 === 0 ? 'scroll-slide-left' : 'scroll-slide-right';
+            
+            return (
+            <Card 
+              key={index} 
+              className={`group overflow-hidden shadow-elegant hover:shadow-luxury transition-all duration-500 transform hover:scale-[1.02] bg-card/50 backdrop-blur-sm border-0 ${animationClass} ${gridVisible ? 'in-view' : ''}`}
+              style={{ transitionDelay: `${index * 200}ms` }}
+            >
               <div className="aspect-[4/3] overflow-hidden">
                 <img 
                   src={product.image}
@@ -64,7 +81,7 @@ const Products = () => {
                 </ul>
               </CardContent>
             </Card>
-          ))}
+          )})}
         </div>
       </div>
     </section>
