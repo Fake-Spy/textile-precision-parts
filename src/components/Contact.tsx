@@ -180,21 +180,23 @@ const Contact = () => {
                 <div>
                   <h4 className="font-semibold text-foreground text-lg mb-2">Address</h4>
                   <p className="text-muted-foreground leading-relaxed">Sai Krupa Engineering Works<br />
-                  Industrial Area, Textile Hub<br />
-                  Your City, State - 123456</p>
+                  Rd Number 6, Udhana GIDC,<br />
+                  Udhna Udhyog Nagar, Udhana,<br />
+                  Surat, Gujarat 394210</p>
                 </div>
                 <div>
                   <h4 className="font-semibold text-foreground text-lg mb-2">Phone</h4>
-                  <p className="text-muted-foreground">+91 98765 43210</p>
+                  <p className="text-muted-foreground">9825918588</p>
                 </div>
                 <div>
                   <h4 className="font-semibold text-foreground text-lg mb-2">Email</h4>
-                  <p className="text-muted-foreground">info@saikrupaengineering.com</p>
+                  <p className="text-muted-foreground">saikrupa.ew@gmail.com</p>
                 </div>
                 <div>
                   <h4 className="font-semibold text-foreground text-lg mb-2">Business Hours</h4>
-                  <p className="text-muted-foreground leading-relaxed">Monday - Saturday: 9:00 AM - 6:00 PM<br />
-                  Sunday: Closed</p>
+                  <p className="text-muted-foreground leading-relaxed">Thursday - Tuesday: 9:00 AM - 7:00 PM<br />
+                  Wednesday: Closed<br />
+                  Note: Sunday working</p>
                 </div>
               </div>
             </div>

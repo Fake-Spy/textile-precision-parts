@@ -38,9 +38,9 @@ const Footer = () => {
           <div>
             <h3 className="font-semibold mb-4">Contact</h3>
             <div className="space-y-2 text-industrial-foreground/80">
-              <p>+1 (555) 123-4567</p>
-              <p>quotes@saikrupaengineering.com</p>
-              <p>Industrial Estate Block A<br />Manufacturing District</p>
+              <p>9825918588</p>
+              <p>saikrupa.ew@gmail.com</p>
+              <p>Rd Number 6, Udhana GIDC<br />Udhna Udhyog Nagar, Udhana<br />Surat, Gujarat 394210</p>
             </div>
           </div>
         </div>
