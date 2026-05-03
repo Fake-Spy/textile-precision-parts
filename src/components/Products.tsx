@@ -1,5 +1,6 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import pulleysImage from "@/assets/pulleys.jpg";
+import pulleysImage from "@/assets/Bush-Pulley.jpg";
+import pulleysImage1 from "@/assets/Corner-Pulley.jpg";
 import bearingsImage from "@/assets/bearings.jpg";
 import componentsImage from "@/assets/components.jpg";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
@@ -7,16 +8,22 @@ import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 const Products = () => {
   const { elementRef: titleRef, isVisible: titleVisible } = useScrollAnimation();
   const { elementRef: gridRef, isVisible: gridVisible } = useScrollAnimation();
-  
+
   const products = [
     {
-      title: "V-Belt Pulleys",
+      title: "Bush Pulleys",
       description: "High-precision V-belt pulleys designed for optimal power transmission in textile machinery",
       image: pulleysImage,
       features: ["Single groove pulleys", "Multiple groove pulleys", "Variable pitch pulleys", "Custom specifications"]
     },
     {
-      title: "Timing Belt Pulleys",
+      title: "Corner Pulleys",
+      description: "High-precision V-belt pulleys designed for optimal power transmission in textile machinery",
+      image: pulleysImage1,
+      features: ["Single groove pulleys", "Multiple groove pulleys", "Variable pitch pulleys", "Custom specifications"]
+    },
+    {
+      title: "Corner Pulleys",
       description: "Accurate timing belt pulleys ensuring precise synchronization in textile manufacturing processes",
       image: bearingsImage,
       features: ["HTD profile pulleys", "AT profile pulleys", "STD profile pulleys", "Custom tooth profiles"]

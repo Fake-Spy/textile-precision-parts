@@ -1,8 +1,8 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
-import Products from "@/components/Products";
-import About from "@/components/About";
-import Contact from "@/components/Contact";
+// import Products from "@/components/Products";
+// import About from "@/components/About";
+// import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import ScrollGear from "@/components/ScrollGear";
 
@@ -11,9 +11,9 @@ const Index = () => {
     <div className="min-h-screen">
       <Header />
       <Hero />
-      <Products />
-      <About />
-      <Contact />
+      {/* <Products /> */}
+      {/* <About /> */}
+      {/* <Contact /> */}
       <Footer />
       <ScrollGear />
     </div>
